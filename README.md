@@ -7,7 +7,7 @@
 - Requires at least: 4.8
 - Tested up to: 7.2
 - Requires PHP: 5.6
-- Stable tag: 2.0
+- Stable tag: 2.1
 - License: GPL2+
 - License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
@@ -58,13 +58,18 @@ Right now the plugin works only for non-repeater text fields. We're working on a
 
 ## Changelog ##
 
+### 2.1 ###
+Release date: December 16th, 2026
+
+* Compatibility: Tested with WordPress 7.2.
+* Translation: Improved translation support for dependency notices.
+
 ### 2.0 ###
 Release date: September 24th, 2026
 
 * Security: Hardened front-end field updates and edit permissions.
 * Security: Restricted scripts and save requests to authorized users.
 * Compatibility: WordPress 7.1.2 and PHP 8.1+ fixes.
-* Compatibility: Tested with WordPress 7.2.
 * Compatibility: Improved ACF/SCF detection and plugin compatibility.
 * Fixed: Save errors, textarea line breaks, script dependencies, and admin notices.
 * Updated: PHPCS fixes and improved documentation.

@@ -3,7 +3,7 @@
  * Plugin Name: ACF On The Go
  * Plugin URI: https://github.com/ncamaa/acf-on-the-go/edit/master/README.md
  * Description: Edit ACF text fields from the front end of your website
- * Version: 2.0
+ * Version: 2.1
  * Author: Nadav Cohen (amaa)
  * Developer: Alkesh Miyani
  * Author URI: https://www.linkedin.com/in/nadav-cohen-wd/
@@ -31,7 +31,7 @@ define( 'ACFG_FILE', __FILE__ );
 define( 'ACFG_DIR', plugin_dir_path( ACFG_FILE ) );
 define( 'ACFG_URL', plugins_url( '/', ACFG_FILE ) );
 define( 'ACFG_BASENAME', plugin_basename( __FILE__ ) );
-define( 'ACFG_VERSION', '2.0' );
+define( 'ACFG_VERSION', '2.1' );
 
 if ( ! class_exists( 'ACFG_Init' ) ) {
 
