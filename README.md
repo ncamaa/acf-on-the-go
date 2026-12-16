@@ -64,6 +64,7 @@ Release date: September 24th, 2026
 * Security: Hardened front-end field updates and edit permissions.
 * Security: Restricted scripts and save requests to authorized users.
 * Compatibility: WordPress 7.1.2 and PHP 8.1+ fixes.
+* Translation: kept dependency notice markup outside translated strings.
 * Compatibility: Improved ACF/SCF detection and plugin compatibility.
 * Fixed: Save errors, textarea line breaks, script dependencies, and admin notices.
 * Updated: PHPCS fixes and improved documentation.
