@@ -107,7 +107,11 @@ if ( ! class_exists( 'ACFG_Init' ) ) {
 				}
 
 				$activation_url = wp_nonce_url( 'plugins.php?action=activate&amp;plugin=' . $activate_plugin . '&amp;plugin_status=all&amp;paged=1&amp;s', 'activate-plugin_' . $activate_plugin );
-				$message        = '<p><strong>' . __( 'ACF on the Go', 'acf-on-the-go' ) . '</strong>' . __( ' Plugin not working because you need to activate the <strong>Advanced Custom Fields</strong> or <strong>Secure Custom Fields</strong> plugin.', 'acf-on-the-go' ) . '</p>';
+				$message        = sprintf(
+					'<p><strong>%1$s</strong> %2$s</p>',
+					esc_html__( 'ACF on the Go', 'acf-on-the-go' ),
+					esc_html__( 'Plugin not working because you need to activate the Advanced Custom Fields or Secure Custom Fields plugin.', 'acf-on-the-go' )
+				);
 				$message       .= '<p>' . sprintf( '<a href="%s" class="button-primary">%s</a>', esc_url( $activation_url ), $activate_label ) . '</p>';
 			} else {
 				if ( ! current_user_can( 'install_plugins' ) ) {
@@ -116,8 +120,12 @@ if ( ! class_exists( 'ACFG_Init' ) ) {
 
 				$install_url = wp_nonce_url( self_admin_url( 'update.php?action=install-plugin&plugin=secure-custom-fields' ), 'install-plugin_secure-custom-fields' );
 
-				$message  = '<p><strong>' . __( 'ACF on the Go', 'acf-on-the-go' ) . '</strong>' . __( ' Plugin not working because you need to install the <strong>Advanced Custom Fields</strong> or <strong>Secure Custom Fields</strong> plugin', 'acf-on-the-go' ) . '</p>';
-				$message .= '<p>' . sprintf( '<a href="%s" class="button-primary">%s</a>', esc_url( $install_url ), __( 'Install Secure Custom Fields Now', 'acf-on-the-go' ) ) . '</p>';
+				$message  = sprintf(
+					'<p><strong>%1$s</strong> %2$s</p>',
+					esc_html__( 'ACF on the Go', 'acf-on-the-go' ),
+					esc_html__( 'Plugin not working because you need to install the Advanced Custom Fields or Secure Custom Fields plugin.', 'acf-on-the-go' )
+				);
+				$message .= sprintf( '<p><a href="%1$s" class="button-primary">%2$s</a></p>', esc_url( $install_url ), esc_html__( 'Install Secure Custom Fields Now', 'acf-on-the-go' ) );
 			}
 
 			// $message already contains its own paragraphs, so it is not wrapped in another <p>.
