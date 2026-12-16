@@ -5,9 +5,9 @@
 - Contributors: amaa, alkesh7
 - Tags: ACF, advanced custom fields, acf front
 - Requires at least: 4.8
-- Tested up to: 7.1
+- Tested up to: 7.2
 - Requires PHP: 5.6
-- Stable tag: 2.0
+- Stable tag: 2.1
 - License: GPL2+
 - License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
@@ -57,6 +57,12 @@ Right now the plugin works only for non-repeater text fields. We're working on a
 9. Review the new content on the 'Edit Page'.
 
 ## Changelog ##
+
+### 2.1 ###
+Release date: December 16th, 2026
+
+* Compatibility: Tested with WordPress 7.2.
+* Translation: Improved translation support for dependency notices.
 
 ### 2.0 ###
 Release date: September 24th, 2026
