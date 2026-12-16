@@ -5,7 +5,7 @@ Plugin URI: https://github.com/ncamaa/acf-on-the-go/edit/master/README.md
 Contributors: amaa, alkesh7
 Tags: ACF, advanced custom fields, acf front, front-end editing, inline editing
 Requires at least: 4.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.6
 Stable tag: 2.0
 License: GPL-2.0-or-later
@@ -68,6 +68,7 @@ Release date: September 24th, 2026
 * Security: Hardened front-end field updates and edit permissions.
 * Security: Restricted scripts and save requests to authorized users.
 * Compatibility: WordPress 7.1.2 and PHP 8.1+ fixes.
+* Compatibility: Tested with WordPress 7.2.
 * Compatibility: Improved ACF/SCF detection and plugin compatibility.
 * Fixed: Save errors, textarea line breaks, script dependencies, and admin notices.
 * Updated: PHPCS fixes and improved documentation.
@@ -105,7 +106,7 @@ Release date: January 31st, 2020
 == Upgrade Notice ==
 
 = 2.0 =
-Security and compatibility release: the front-end save request now only accepts opted-in ACF fields, and the plugin is tested with WordPress 7.1.2. Updating is strongly recommended.
+Security and compatibility release: the front-end save request now only accepts opted-in ACF fields, and the plugin is tested with WordPress 7.2. Updating is strongly recommended.
 
 = 1.0.3 =
 Maintenance release: front-end asset cache-busting fix, coding-standards cleanup, and tested up to WordPress 7.1.

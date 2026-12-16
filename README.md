@@ -5,7 +5,7 @@
 - Contributors: amaa, alkesh7
 - Tags: ACF, advanced custom fields, acf front
 - Requires at least: 4.8
-- Tested up to: 7.1
+- Tested up to: 7.2
 - Requires PHP: 5.6
 - Stable tag: 2.0
 - License: GPL2+
@@ -64,6 +64,7 @@ Release date: September 24th, 2026
 * Security: Hardened front-end field updates and edit permissions.
 * Security: Restricted scripts and save requests to authorized users.
 * Compatibility: WordPress 7.1.2 and PHP 8.1+ fixes.
+* Compatibility: Tested with WordPress 7.2.
 * Compatibility: Improved ACF/SCF detection and plugin compatibility.
 * Fixed: Save errors, textarea line breaks, script dependencies, and admin notices.
 * Updated: PHPCS fixes and improved documentation.
